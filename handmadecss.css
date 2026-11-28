@@ -140,6 +140,7 @@ input {
     background-color: white;
     border-radius: 20px;
     border: none;
+    margin-top: .5rem;
 }
 
 button {
