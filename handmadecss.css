@@ -1,0 +1,150 @@
+h1 {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 1.18rem;
+    letter-spacing: -0.01em;
+    font-size: 130px;
+    color: var(--purple);
+    text-align: center;
+}
+
+h2 {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 60px;
+    color: var(--ink);
+    text-align: left;
+    margin: 0;
+}
+
+.portrait {
+    border-radius: 100px;
+    max-width: calc(100vw - 20px);
+    width: 500px;
+}
+
+:root {
+    /* type */
+    --display: "Fraunces", Georgia, "Times New Roman", serif;
+    --body: "Spectral", Georgia, serif;
+    --ui: "Work Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --paper: #e4daf2;
+    --ink: #241b33;
+    --ink-soft: #5c5273;
+    --purple: #7a5cf0;
+    --purple2: rgb(77, 40, 227);
+
+}
+
+html {
+    background-color: var(--paper);
+}
+
+body {
+    padding: 10px;
+
+}
+
+.container {
+    width: 900px;
+    max-width: calc(100vw - 60px);
+    margin: auto;
+}
+
+.small-container {
+    width: 600px;
+    margin-top: 400px;
+    max-width: calc(100vw - 60px);
+    margin: auto;
+}
+
+
+.two-col {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr 1fr;
+
+    @media screen and (max-width: 700px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+p {
+    font-family: var(--body);
+    font-size: 1.1rem;
+}
+
+.pullquote {
+    background: #c3b5ff;
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.fave-box {
+    background: #ece8ff;
+    border-radius: 30px;
+    padding: 1.5rem;
+}
+
+.fav-grid {
+    display: grid;
+    gap: .5rem;
+    grid-template-columns: 1fr 1fr;
+    font-family: var(--body);
+    margin-top: 30px;
+
+    @media screen and (max-width: 700px) {
+        grid-template-columns: 1fr;
+    }
+}
+
+h3 {
+    color: var(--ink);
+}
+
+.favorites__note {
+    font-size: 14px;
+    text-align: center;
+}
+
+.current-project {
+    background: rgba(255, 255, 255, 0.41);
+
+    border-radius: 30px;
+    padding: 1rem 4rem;
+    margin-top: 100px;
+    box-shadow: inset 0 -20px 60px rgba(0, 0, 0, .1);
+    width: 700px;
+
+}
+
+.project {
+    font-size: 1.2rem;
+}
+
+
+.playlist {
+    margin-top: 100px
+}
+
+.purple {
+    color: var(--purple);
+
+}
+
+textarea,
+input {
+    width: 100%;
+    padding: .4rem
+}
+
+button {
+    background-color: var(--purple);
+    color: white;
+    border-radius: 1000px;
+    padding: .5rem 1rem;
+    border: none;
+    ;
+}
