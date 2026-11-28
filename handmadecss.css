@@ -136,9 +136,10 @@ h3 {
 textarea,
 input {
     width: 100%;
-    padding: .4rem 2rem;
+    padding: .4rem 1rem;
     background-color: white;
     border-radius: 20px;
+    border: none;
 }
 
 button {
